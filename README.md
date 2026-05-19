@@ -27,7 +27,7 @@ Press `Ctrl+P` → type "Snippet Commander" → check or uncheck the snippets yo
 2. Copy them to your vault: `.obsidian/plugins/snippet-commander/`
 3. Enable the plugin in Settings → Community Plugins
 
-### Via Community Plugins *(coming soon)*
+### Via Community Plugins
 Search for **Snippet Commander** in the Obsidian Community Plugins browser.
 
 ## Support
