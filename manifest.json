@@ -1,0 +1,10 @@
+{
+	"id": "snippet-commander",
+	"name": "Snippet Commander",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Quickly toggle CSS snippets from the command palette.",
+	"author": "",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}

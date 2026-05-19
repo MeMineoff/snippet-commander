@@ -1,0 +1,14 @@
+.snippet-commander-description {
+	margin-bottom: 1rem;
+	color: var(--text-muted);
+}
+
+.snippet-commander-empty {
+	color: var(--text-muted);
+}
+
+.snippet-commander-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}

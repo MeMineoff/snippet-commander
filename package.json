@@ -1,0 +1,18 @@
+{
+	"name": "snippet-commander",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Obsidian plugin for quickly toggling CSS snippets.",
+	"main": "main.js",
+	"scripts": {
+		"build": "tsc --noEmit && node esbuild.config.mjs",
+		"check": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/node": "latest",
+		"builtin-modules": "latest",
+		"esbuild": "latest",
+		"obsidian": "latest",
+		"typescript": "latest"
+	}
+}
